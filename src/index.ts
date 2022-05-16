@@ -51,6 +51,10 @@ export interface Options {
    */
   ignoreMinAndMaxItems: boolean
   /**
+   * Maximum number of tuples to emit for bounded-size array types.
+   */
+  maxItems: number
+  /**
    * Append all index signatures with `| undefined` so that they are strictly typed.
    *
    * This is required to be compatible with `strictNullChecks`.
@@ -84,6 +88,7 @@ export const DEFAULT_OPTIONS: Options = {
   enableConstEnums: true,
   format: true,
   ignoreMinAndMaxItems: false,
+  maxItems: 20,
   strictIndexSignatures: false,
   style: {
     bracketSpacing: false,

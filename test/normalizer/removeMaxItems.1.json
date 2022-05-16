@@ -1,0 +1,61 @@
+{
+  "name": "Remove maxItems if it is big enough to likely cause OOMs",
+  "in": {
+    "additionalProperties": false,
+    "id": "RemoveMaxItems",
+    "properties": {
+      "a": {
+        "minItems": 5,
+        "type": "array"
+      },
+      "b": {
+        "maxItems": 50,
+        "minItems": 5,
+        "type": "array"
+      },
+      "c": {
+        "maxItems": 50,
+        "type": "array"
+      },
+      "f": {
+        "maxItems": 15,
+        "minItems": 5,
+        "type": "array"
+      },
+      "g": {
+        "maxItems": 15,
+        "type": "array"
+      }
+    },
+    "required": []
+  },
+  "out": {
+    "additionalProperties": false,
+    "id": "RemoveMaxItems",
+    "properties": {
+      "a": {
+        "minItems": 5,
+        "type": "array"
+      },
+      "b": {
+        "minItems": 5,
+        "type": "array"
+      },
+      "c": {
+        "minItems": 0,
+        "type": "array"
+      },
+      "f": {
+        "maxItems": 15,
+        "minItems": 5,
+        "type": "array"
+      },
+      "g": {
+        "maxItems": 15,
+        "minItems": 0,
+        "type": "array"
+      }
+    },
+    "required": []
+  }
+}

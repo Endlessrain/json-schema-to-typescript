@@ -161,6 +161,8 @@ Boolean values can be set to false using the 'no-' prefix.
       Prepend enums with 'const'?
   --format
       Format code? Set this to false to improve performance.
+  --maxItems
+      Maximum number of tuples to emit for bounded-size array types
   --style.XXX=YYY
       Prettier configuration
   --unknownAny
